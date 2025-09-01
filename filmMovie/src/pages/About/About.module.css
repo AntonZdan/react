@@ -1,0 +1,43 @@
+.aboutContainer{
+    display: flex;
+    align-items: center;
+    width: 1000px;
+    margin: 8em auto;
+    color: white;
+    justify-content: center;    
+}
+
+.textContainer{
+    max-width: 600px;   
+    line-height: 1.5;
+    padding: 0em 2em;
+    text-align: justify;
+    }
+
+.image{
+    width: 300px;
+    border-radius: 10px;
+    height: 310px;
+}
+
+.button{
+    display: flex;
+    position: absolute;
+    bottom: 180px;
+    left: 66%;
+}
+
+.btnBack{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #919ea1;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btnBack:hover{
+    background-color: #6b7c7f;
+    color: white;
+}

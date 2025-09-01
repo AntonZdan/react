@@ -1,0 +1,33 @@
+body{
+    background-image: url(../../assets/images/backGroundImage.jpg);
+    background-size: cover;
+}
+
+.home{
+    color: white;
+    width: 700px;
+    margin: 5em auto;
+}
+
+.links{
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.links a{
+     text-decoration: none;
+    background: rgb(157, 155, 155);
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.links a:hover{
+    background: rgb(255, 255, 255);
+    color: black;
+    transition: 0.5s;
+}
